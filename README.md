@@ -1,6 +1,6 @@
-# ${{ values.name }}
+# cristal-llm
 
-${{ values.description }}
+cristal-llm service
 
 ## Stack
 - Python · FastAPI · LiteLLM Gateway
