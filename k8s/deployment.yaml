@@ -29,7 +29,7 @@ spec:
         imagePullPolicy: Always
         envFrom:
         - secretRef:
-            name: PLACEHOLDER_DB_SECRET
+            name: dxp-db-cristal-db3
             optional: true
         ports:
         - containerPort: 8000
